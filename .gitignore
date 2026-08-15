@@ -1,0 +1,15 @@
+# Local configuration and secrets
+appsettings.json
+local.settings.json
+
+# .NET build output
+bin/
+obj/
+.verify-build/
+publish/
+*.zip
+
+# Generated runtime output
+results/
+*.log
+scripts/deployment-output.json

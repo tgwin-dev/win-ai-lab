@@ -1,0 +1,11 @@
+{
+  "SubscriptionId": "<AZURE_SUBSCRIPTION_ID>",
+  "ResourceGroup": "<RESOURCE_GROUP_NAME>",
+  "Location": "australiaeast",
+  "StorageAccount": "<STORAGE_ACCOUNT_NAME>",
+  "BlobContainer": "documents",
+  "ServiceBusNamespace": "<SERVICE_BUS_NAMESPACE>",
+  "ServiceBusQueue": "document-processing",
+  "FunctionApp": "<FUNCTION_APP_NAME>",
+  "EventSubscription": "blob-created-to-function"
+}

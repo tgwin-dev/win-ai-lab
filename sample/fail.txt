@@ -1,0 +1,5 @@
+This looks like a perfectly normal document.
+
+The worker never actually reads this text, though: the failure is triggered by
+the file NAME containing "fail". The worker throws before it downloads the blob,
+so it demonstrates abandon -> redelivery -> dead-letter regardless of content.

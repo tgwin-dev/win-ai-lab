@@ -1,0 +1,9 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AzureWebJobsStorage": "<STORAGE_CONNECTION_STRING>",
+    "ServiceBusConnection": "<SERVICE_BUS_CONNECTION_STRING>",
+    "ServiceBusQueueName": "document-processing"
+  }
+}

@@ -1,0 +1,15 @@
+INVOICE  #INV-2026-0842
+Date: 2026-08-10
+Bill to: Contoso Pty Ltd, 14 Market Street, Sydney NSW 2000
+
+Description                         Qty     Unit Price     Amount
+-----------------------------------------------------------------
+Cloud consulting (Service Bus)       12       $180.00     $2,160.00
+Event Grid integration workshop       1       $950.00       $950.00
+Priority support (monthly)            1       $300.00       $300.00
+-----------------------------------------------------------------
+                                          Subtotal        $3,410.00
+                                          GST (10%)          $341.00
+                                          Total           $3,751.00
+
+Payment terms: Net 30. Please remit to BSB 062-000 Acct 1234 5678.

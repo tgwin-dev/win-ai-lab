@@ -1,0 +1,1 @@
+This document describes an AI document processing workflow. The application receives a document, processes it asynchronously, generates a summary, and stores the result.

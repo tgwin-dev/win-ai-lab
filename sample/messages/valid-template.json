@@ -1,0 +1,7 @@
+{
+  "documentId": "manual-0001",
+  "blobUrl": "https://<STORAGE_ACCOUNT>.blob.core.windows.net/documents/sample.txt",
+  "blobName": "sample.txt",
+  "eventType": "Manual.Test",
+  "requestedAtUtc": "2026-08-13T00:00:00Z"
+}
