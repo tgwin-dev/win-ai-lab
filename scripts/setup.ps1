@@ -1,6 +1,8 @@
 param(
     [string]$SubscriptionId = "",
-    [string]$ResourceGroup = "",
+    [Parameter(Mandatory = $true)]
+    [ValidateNotNullOrEmpty()]
+    [string]$ResourceGroup,
     [string]$Location = "australiaeast",
     [string]$NamePrefix = "ai200messagingdemo"
 )
@@ -45,6 +47,13 @@ $functionApp = "$NamePrefix$($suffix)func"
 $serviceBusNs = "$NamePrefix$($suffix)sb"
 $queueName = "document-processing"
 $eventSubName = "blob-created-to-function"
+
+Write-Host "Creating or updating resource group: $ResourceGroup"
+Invoke-AzCli @(
+    "group", "create",
+    "--name", $ResourceGroup,
+    "--location", $Location
+)
 
 Write-Host "Creating Storage Account: $storageName"
 Invoke-AzCli @(
